@@ -2,7 +2,7 @@
   "name": "PetArk Owners",
   "short_name": "PetArk Owners",
   "description": "PetArk connects pet owners with vet clinics",
-  "start_url": "/",
+  "start_url": "/login",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#22c55e",

@@ -52,14 +52,8 @@ export default function RegisterComp() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full opacity-5 bg-white" />
 
           <div className="relative z-10 flex flex-col gap-6">
-            <Link href="/">
-              <Image
-                src="/petark_logo-remove.png"
-                alt="PetArk Logo"
-                width={300}
-                height={300}
-                className="h-20 w-auto object-contain"
-              />
+            <Link href="/" className="flex items-center gap-2 mb-6 text-pry-clr sec-ff font-semibold">
+              Petark
             </Link>
 
             <div>
