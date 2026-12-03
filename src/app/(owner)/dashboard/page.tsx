@@ -6,7 +6,7 @@ import DashboardCard from "@/components/dashboard-card";
 
 export default function UserDashboard() {
     return (
-        <main className="p-6 space-y-6">
+        <main className="p-6 space-y-2">
             <DashboardCard />
         </main>
     );
